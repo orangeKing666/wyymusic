@@ -3,7 +3,7 @@
 .margin-T35 {margin-top: 0.35rem;}
 .margin-T64 {margin-top: 0.64rem;}
 
-.header { background: #646464; }
+.header { background: linear-gradient(135deg, rgb(51, 167, 255) 0%, rgb(51, 65, 255) 100%); }
 .header .tit { 
     font-size: 0.18rem;
     text-align: center;
