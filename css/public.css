@@ -1,0 +1,81 @@
+/* css/public.css */
+
+.margin-T35 {margin-top: 0.35rem;}
+.margin-T64 {margin-top: 0.64rem;}
+
+.header { background: #646464; }
+.header .tit { 
+    font-size: 0.18rem;
+    text-align: center;
+    padding: 0.09rem 0 0.08rem 0;
+    color: #fff;
+}
+.search, .result{
+    font-size: 0.16rem;
+    color: #333;
+}
+.search .search-input {
+    margin: 0 auto;
+    max-width: 6.28rem;
+    background: #FFF;
+    border: 1px solid #BEBEBE;
+    display: flex;
+    padding: 0.04rem 0.16rem 0.04rem 0.19rem;
+    border-radius: 0.06rem;
+}
+.search .search-input .inp {
+    flex: 1;
+}
+.result .res{
+    margin: 0 auto;
+    max-width: 6.28rem;
+}
+.result .item {
+    margin-top: 0.07rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    padding: 0.24rem 0;
+}
+.result .item .item-card {
+    display: flex;
+    gap: 0.1rem;
+    background: #EEEEEE;
+    padding: 0.16rem 0.32rem 0.16rem 0.16rem;
+}
+.result .item .item-card .headImg {
+    width: 0.64rem;
+    height: 0.64rem;
+    background: #C4C4C4;
+}
+.result .item .item-card .headImg>img{
+    width: 100%;
+    height: 100%;
+}
+.result .item .item-card .text {
+    flex: 1;
+}
+.result .item .item-card .tbox {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+.result .item .item-card .tbox .links {
+    text-align: right;
+}
+.result .item .item-card .tbox .links a {
+    margin-right: 0.24rem;
+}
+.result .item .item-card .tbox .links a:last-child {
+    margin-right: 0;
+}
+.links a { color: rgba(51, 51, 51, 0.6); transition: all .8s; }
+.links a:hover { color: rgba(51, 51, 51, 1); }
+.pageUp , .pagedown { font-size: 0.16rem; }
+@media (max-width: 760px) {
+    .header .tit { font-size: 0.32rem; }
+    .search, .result { font-size: 0.32rem; }
+    .result .item { margin-top: 0.1rem; }
+    .result .item .item-card .headImg { height: 1rem; width: 1rem; }
+}

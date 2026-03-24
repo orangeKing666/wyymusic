@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no,maximum-scale=1.0, minimum-scale=1.0">
+    <title>网易云音乐</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/public.css">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <h3 class="tit">网易云音乐</h3>
+        </div>
+    </div>
+    <div class="search margin-T64">
+        <div class="container">
+            <div class="search-input">
+                <input type="text" placeholder="请输入要搜索的音乐名" class="inp">
+                <button class="search-btn">搜索</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="result margin-T35">
+        <div class="container">
+            <div class="res">
+                <h3>搜索结果</h3>
+                <ul class="item"></ul>
+                <div class="musicMp3">
+                    <audio src="" class="mp3" controls></audio>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./js/axios.min.js"></script>
+    <script src="./js/public.js"></script>
+</body>
+</html>

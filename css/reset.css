@@ -1,0 +1,145 @@
+/* css/reset.css */
+
+/* ========== 基础重置 ========== */
+/* 1. 统一盒模型：宽高包含边框和内边距，简化布局计算 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. 重置根元素：设置基础字体、行高，消除默认滚动条抖动 */
+html {
+  /* 1rem = 10px，方便计算（默认16px → 62.5% = 10px） */
+  font-size: 62.5%;
+  /* 防止横向滚动 */
+  overflow-x: hidden;
+}
+
+/* 3. 重置body：基础字体、行高、颜色，消除默认边距 */
+body {
+  font-family: "Microsoft Yahei", Arial, Helvetica, sans-serif;
+  font-size: 1.6rem; /* 恢复默认16px */
+  line-height: 1.5; /* 舒适的行高 */
+  color: #333; /* 基础文字颜色 */
+  background-color: #fff; /* 基础背景色 */
+  -webkit-font-smoothing: antialiased; /* 抗锯齿，文字更清晰 */
+}
+
+/* ========== 元素重置 ========== */
+/* 4. 重置列表：去掉默认符号和边距 */
+ul,
+ol {
+  list-style: none;
+}
+
+/* 5. 重置链接：去掉下划线，统一颜色，消除点击高亮 */
+a {
+  text-decoration: none;
+  color: inherit; /* 继承父元素颜色 */
+  cursor: pointer;
+}
+a:hover,
+a:active,
+a:focus {
+  text-decoration: none;
+  outline: none; /* 去掉焦点轮廓 */
+  -webkit-tap-highlight-color: transparent; /* 去掉移动端点击高亮 */
+}
+
+/* 6. 重置图片/视频：响应式，去掉默认边框，垂直对齐 */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  border: none;
+  vertical-align: middle; /* 消除底部空白间隙 */
+}
+
+/* 7. 重置表格：消除默认间距，边框合并 */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* 8. 重置表单元素：消除默认样式，统一外观 */
+input,
+textarea,
+select,
+button {
+  font-family: inherit; /* 继承字体 */
+  font-size: inherit; /* 继承字号 */
+  line-height: inherit; /* 继承行高 */
+  color: inherit; /* 继承颜色 */
+  background: transparent; /* 透明背景 */
+  border: none; /* 去掉边框 */
+  outline: none; /* 去掉焦点轮廓 */
+  resize: none; /* 禁止textarea默认缩放 */
+}
+/* 按钮重置：消除默认样式，鼠标移上变手型 */
+button {
+  cursor: pointer;
+  -webkit-appearance: none; /* 去掉移动端默认样式 */
+  appearance: none;
+}
+/* 禁用状态：统一样式 */
+button:disabled,
+input:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* ========== 通用重置 ========== */
+/* 9. 清除浮动（兼容旧写法） */
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+  height: 0;
+  visibility: hidden;
+}
+.clearfix {
+  *zoom: 1; /* 兼容IE6/7 */
+}
+
+/* 10. 重置标题：去掉默认加粗和边距，继承字号 */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: normal;
+  margin: 0;
+  font-size: inherit;
+}
+
+/* 11. 重置段落/引用：去掉默认边距 */
+p,
+blockquote,
+pre {
+  margin: 0;
+}
+
+/* 12. 重置hr：统一样式 */
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 1rem 0;
+}
+
+/* 响应式设置 */
+@media (max-width: 1920px) or (min-width: 1921px) {
+    html { font-size: calc(10000vw / 1920) !important; width: 100%; }
+    .container { width: clamp(85%, 80%, 90%) !important; margin: 0 auto; box-sizing: border-box; transition: all .3s; }
+}
+@media (max-width: 1100px) {
+    html { font-size: calc(10000vw / 1100) !important; }
+    .container { width: 100% !important; padding: 0 0.3rem; }
+}
+@media (max-width: 760px) {
+    html { font-size: calc(10000vw / 760) !important; }
+    .container { width: 100% !important; padding: 0 0.2rem; }
+}
